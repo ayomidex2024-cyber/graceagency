@@ -3,54 +3,46 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grace Agency — Web Design, Email Marketing, Automation & SEO ($100+)</title>
-  <meta name="description" content="Grace Agency builds high-converting websites, email marketing systems, SEO visibility, and workflow automations across Wix, WordPress, Webflow, Shopify, Klaviyo, Zapier & Make — starting from $100 USD." />
+  <title>Grace Agency — High-Converting Websites, Email Marketing, Automation & SEO ($100+)</title>
+  <meta name="description" content="Grace Agency builds custom websites, email marketing, workflow automations, and technical SEO starting from $100 USD per platform." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <div class="scroll-progress-bar" aria-hidden="true"></div>
 
-  <!-- HEADER WITH BESPOKE LOGO & DIRECTIONAL HAND NAV GUIDE -->
+  <!-- HEADER WITH LOGO & POINTING HAND NAV GUIDE -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-logo" aria-label="Grace Agency Home">
-        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="10,2 46,2 46,38 38,46 2,46 2,10" fill="#0B0B0F" stroke="#E5B84B" stroke-width="2" />
-          <path d="M31 15H18L13 20V28L18 33H31V24H23" stroke="#FFD36E" stroke-width="2.8" stroke-linecap="square" />
-          <rect x="29" y="29" width="5" height="5" fill="#D97736" />
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="36" height="36" rx="8" fill="#0B0E15" stroke="#3B82F6" stroke-width="1.8" />
+          <path d="M25.5 13H15.5L12 16.5V23.5L15.5 27H25.5V20.5H19.5" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="26" cy="26" r="2.2" fill="#3B82F6" />
         </svg>
-        <div class="brand-text">
-          <span class="brand-name">GRACE <span>AGENCY</span></span>
-          <span class="brand-tag">WEB • EMAIL • AUTOMATION • SEO</span>
-        </div>
+        <span class="brand-name">grace<span>agency</span></span>
       </a>
 
       <nav class="nav-wrap" aria-label="Primary Navigation">
-        <a href="index.html" class="nav-link active" data-hand-hint="HOME"><span class="nav-num">01</span> Home</a>
-        <a href="about.html" class="nav-link" data-hand-hint="OUR STORY"><span class="nav-num">02</span> About</a>
-        <a href="services.html" class="nav-link" data-hand-hint="PLATFORMS & $100+"><span class="nav-num">03</span> Service</a>
-        <a href="contact.html" class="nav-link" data-hand-hint="QUOTE CALCULATOR"><span class="nav-num">04</span> Contact</a>
+        <a href="index.html" class="nav-link active" data-hand-hint="HOME">Home</a>
+        <a href="about.html" class="nav-link" data-hand-hint="ABOUT">About</a>
+        <a href="services.html" class="nav-link" data-hand-hint="SERVICES">Service</a>
+        <a href="#testimonials" class="nav-link" data-hand-hint="REVIEWS">Testimonials</a>
+        <a href="contact.html" class="nav-link" data-hand-hint="PRICING">Contact</a>
         <div class="nav-hand-pointer" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="currentColor">
             <path d="M10.5 2C9.67 2 9 2.67 9 3.5V11l-2.6-1.73a1.4 1.4 0 0 0-1.94.39c-.38.57-.27 1.34.26 1.78L9 15v5c0 1.1.9 2 2 2h6c1.66 0 3-1.34 3-3v-6.5c0-.83-.67-1.5-1.5-1.5S17 11.67 17 12.5V11c0-.83-.67-1.5-1.5-1.5S14 10.17 14 11V9.5c0-.83-.67-1.5-1.5-1.5S11 8.67 11 9.5V3.5c0-.83-.67-1.5-1.5-1.5z" />
           </svg>
-          <span class="nav-hand-label">YOU ARE HERE</span>
+          <span class="nav-hand-label">ACTIVE</span>
         </div>
       </nav>
 
       <div class="header-actions">
-        <a href="contact.html" class="btn-gold btn-sm header-cta-desktop">Build Quote $100+</a>
-        <button type="button" class="mobile-menu-btn" data-menu-open aria-label="Open Navigation Menu">
-          <span>MENU</span>
-          <svg width="18" height="14" viewBox="0 0 18 14" fill="none">
-            <rect width="18" height="2" fill="#F7F4EC" />
-            <rect y="6" width="12" height="2" fill="#E5B84B" />
-            <rect y="12" width="18" height="2" fill="#F7F4EC" />
-          </svg>
-        </button>
+        <span class="header-pill-tag">$100+ PRICING</span>
+        <a href="contact.html" class="btn-blue btn-sm header-cta-desktop">Build Quote $100+</a>
+        <button type="button" class="mobile-menu-btn" data-menu-open aria-label="Open Navigation Menu">MENU ☰</button>
       </div>
     </div>
   </header>
@@ -58,398 +50,742 @@
   <!-- MOBILE DRAWER -->
   <div class="mobile-drawer" aria-label="Mobile Navigation">
     <div style="display:flex;align-items:center;justify-content:space-between;">
-      <span class="brand-name">GRACE <span>AGENCY</span></span>
+      <span class="brand-name">grace<span>agency</span></span>
       <button type="button" class="mobile-menu-btn" data-menu-close style="display:inline-flex;">CLOSE ×</button>
     </div>
     <div class="mobile-drawer-links">
       <a href="index.html" class="mobile-drawer-link active"><span>01 / Home</span><span>→</span></a>
       <a href="about.html" class="mobile-drawer-link"><span>02 / About</span><span>→</span></a>
-      <a href="services.html" class="mobile-drawer-link"><span>03 / Service & Platforms</span><span>→</span></a>
-      <a href="contact.html" class="mobile-drawer-link"><span>04 / Contact & $100+ Calculator</span><span>→</span></a>
+      <a href="services.html" class="mobile-drawer-link"><span>03 / Service &amp; Platforms</span><span>→</span></a>
+      <a href="contact.html" class="mobile-drawer-link"><span>04 / Contact &amp; $100+ Calculator</span><span>→</span></a>
     </div>
-    <div style="display:flex;flex-direction:column;gap:0.75rem;font-family:var(--font-mono);font-size:0.8rem;color:var(--text-muted);">
-      <div>EMAIL: <a href="mailto:graceagencyb@gmail.com" style="color:var(--gold-bright);">graceagencyb@gmail.com</a></div>
-      <div>WHATSAPP: <a href="https://wa.me/2349133304431" target="_blank" rel="noopener" style="color:var(--gold-bright);">+234 913 330 4431</a></div>
+    <div style="font-family:var(--font-mono);font-size:0.78rem;color:var(--text-muted);">
+      <div>EMAIL: <a href="mailto:graceagencyb@gmail.com" style="color:var(--blue-bright);">graceagencyb@gmail.com</a></div>
+      <div>WHATSAPP: <a href="https://wa.me/2349133304431" target="_blank" rel="noopener" style="color:var(--blue-bright);">+234 913 330 4431</a></div>
     </div>
   </div>
 
-  <!-- HERO SECTION WITH LIVE VIDEO BACKGROUND + ROTATING CIRCLE BOX + STOPWATCH -->
+  <!-- SECTION 1: HERO (PURE BLACK + LEFT HEADLINE + RIGHT VIDEO BOX + 4 COUNTERS) -->
   <section class="hero-section">
-    <div class="hero-video-layer">
-      <canvas id="hero-motion-canvas" class="hero-canvas-bg" aria-hidden="true"></canvas>
-      <video id="hero-video" class="hero-video-el" autoplay muted loop playsinline aria-label="Grace Agency kinetic obsidian and gold motion video"></video>
-    </div>
-    <div class="hero-scrim" aria-hidden="true"></div>
-
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow-tag">
-          <span class="eyebrow-dot"></span>
-          <span>Grace Agency • Websites • Email • Automation • SEO</span>
+    <div class="container">
+      <div class="hero-top-grid">
+        <div>
+          <span class="eyebrow-pill">HIGH-CONVERSION SYSTEMS • WEB, EMAIL &amp; AUTOMATION</span>
+          <h1 class="display-h1" style="margin-top:1rem;">
+            High-Converting <span class="accent-blue">Websites</span> Built to Scale.
+          </h1>
+          <p class="hero-sub">
+            Grace Agency builds custom websites (Wix, WordPress, Webflow, Shopify, Framer), lifecycle email marketing, workflow automations, and technical SEO — starting at <strong style="color:#ffffff;">$100 USD</strong> per service.
+          </p>
+          <div class="hero-btn-row">
+            <a href="#calculator-section" class="btn-blue">START A PROJECT ($100+) →</a>
+            <a href="services.html" class="btn-dark">VIEW PLATFORMS →</a>
+            <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="btn-dark">ON UPWORK ↗</a>
+          </div>
         </div>
 
-        <h1 class="display-title hero-h1">
-          Digital Systems Built to <span class="gold-gradient-text">Convert, Automate</span> &amp; Scale.
-        </h1>
-
-        <p class="hero-sub">
-          From custom websites on Wix, Webflow, WordPress &amp; Shopify to high-ROI Email Marketing,
-          Zapier/Make Automations, and Search Visibility — choose your exact services and budget starting from <strong style="color:var(--gold-bright);">$100 USD</strong>.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="contact.html" class="btn-gold">
-            <span>Configure Your Price ($100+)</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a href="services.html" class="btn-outline">
-            <span>Explore All Platforms</span>
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        <div class="hero-proof-strip">
-          <span><strong>$100 USD</strong> Starting Rate Per Service</span>
-          <span><strong>30+</strong> Supported Platforms</span>
-          <span><strong>100%</strong> Transparent Self-Pricing</span>
-          <span><strong>Direct</strong> Email, WhatsApp &amp; Upwork</span>
+        <!-- SECOND BLOCK IN HERO: LIVE VIDEO SHOWREEL + ROTATING ORBIT -->
+        <div class="hero-video-card" data-reveal>
+          <canvas id="hero-motion-canvas" class="hero-canvas-bg" aria-hidden="true"></canvas>
+          <video id="hero-video" class="hero-video-el" autoplay muted loop playsinline aria-label="Grace Agency Showreel Video"></video>
+          <div class="hero-video-overlay">
+            <div class="video-top-bar">
+              <span>● GRACE AGENCY // SHOWREEL VIDEO</span>
+              <button type="button" id="hero-video-toggle" class="sw-btn">PAUSE</button>
+            </div>
+            <div class="video-center-orbit">
+              <div class="orbit-ring-outer" aria-hidden="true"></div>
+              <div class="orbit-ring-inner" aria-hidden="true"></div>
+              <div class="orbit-center-label">
+                <strong>GRACE AGENCY</strong>
+                <span>WEB • EMAIL • AUTO • SEO</span>
+              </div>
+            </div>
+            <div class="video-bottom-bar">
+              <span>PLATFORMS: WIX • WEBFLOW • KLAVIYO • ZAPIER</span>
+              <span style="color:var(--blue-bright);">FROM $100 USD</span>
+            </div>
+          </div>
         </div>
       </div>
 
-      <!-- RIGHT TELEMETRY STACK: ROTATING CIRCLE BOX + LIVE STOPWATCH -->
-      <div class="hero-telemetry-stack">
-        <!-- ROTATING CIRCLE BOX -->
-        <div class="rotating-circle-box">
-          <div class="orbit-stage">
-            <div class="orbit-ring-outer" aria-hidden="true"></div>
-            <svg class="orbit-svg-text" viewBox="0 0 220 220" aria-hidden="true">
-              <defs>
-                <path id="circleTextPath" d="M 110, 110 m -84, 0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0" />
-              </defs>
-              <text fill="#E5B84B" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="700" letter-spacing="3.2">
-                <textPath href="#circleTextPath">GRACE AGENCY • WEB • EMAIL • AUTOMATION • SEO •</textPath>
-              </text>
-            </svg>
-            <div class="orbit-ring-inner" aria-hidden="true"></div>
-            <a href="contact.html" class="orbit-core" title="Open $100+ Quote Calculator">
-              <span class="price-from">Starts From</span>
-              <span class="price-val">$100</span>
-              <span class="price-sub">Pick Your Price</span>
-            </a>
+      <!-- 4 COUNTER CARDS ROW (WITH LIVE ANIMATED COUNTERS & STOPWATCH) -->
+      <div class="hero-counters-grid">
+        <div class="counter-card" data-reveal>
+          <div class="counter-val" data-count-to="140" data-suffix="+">140<span class="plus">+</span></div>
+          <div class="counter-label">Websites &amp; Funnels Delivered</div>
+        </div>
+        <div class="counter-card" data-reveal>
+          <div class="counter-val" data-count-to="35" data-suffix="+">35<span class="plus">+</span></div>
+          <div class="counter-label">Platforms Supported</div>
+        </div>
+        <div class="counter-card" data-reveal>
+          <div class="counter-val" data-count-to="14262" data-suffix="+">14,262<span class="plus">+</span></div>
+          <div class="counter-label">Automated Tasks Executed</div>
+        </div>
+        <div class="counter-card" data-stopwatch data-reveal>
+          <div class="counter-val" style="font-family:var(--font-mono);font-size:1.35rem;color:var(--blue-bright);">
+            <span data-sw-main>00:00:00</span><span data-sw-ms style="font-size:0.85rem;color:#ffffff;">.00</span>
+          </div>
+          <div class="counter-label" style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;">
+            <span>LIVE STOPWATCH</span>
+            <span style="display:inline-flex;gap:0.25rem;">
+              <button type="button" class="sw-btn active" data-sw-toggle style="padding:1px 6px;font-size:0.56rem;">PAUSE</button>
+              <button type="button" class="sw-btn" data-sw-reset style="padding:1px 6px;font-size:0.56rem;">RESET</button>
+            </span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- LIVE STOPWATCH / CHRONOMETER COUNTER -->
-        <div class="stopwatch-box" data-stopwatch>
-          <div class="stopwatch-head">
-            <span class="live-rec-badge"><span class="live-rec-dot"></span> EXECUTION CHRONOMETER</span>
-            <span>LIVE STOPWATCH</span>
+  <!-- TICKER MARQUEE -->
+  <div class="marquee-band">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot"></span>WIX &amp; WIX STUDIO</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>WORDPRESS &amp; ELEMENTOR</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>WEBFLOW</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>SHOPIFY</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>FRAMER &amp; REACT</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>KLAVIYO &amp; MAILCHIMP</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>ACTIVECAMPAIGN</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>ZAPIER &amp; MAKE</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>N8N &amp; GOHIGHLEVEL</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>TECHNICAL SEO</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>WIX &amp; WIX STUDIO</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>WORDPRESS &amp; ELEMENTOR</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>WEBFLOW</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>SHOPIFY</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>FRAMER &amp; REACT</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>KLAVIYO &amp; MAILCHIMP</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>ACTIVECAMPAIGN</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>ZAPIER &amp; MAKE</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>N8N &amp; GOHIGHLEVEL</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>TECHNICAL SEO</span>
+    </div>
+  </div>
+
+  <!-- SECTION 2: DESIGN PRECISION MEETS HANDS-FREE AUTOMATION -->
+  <section class="section-pad" style="background:var(--bg-black);">
+    <div class="container">
+      <div style="margin-bottom:2rem;" data-reveal>
+        <span class="eyebrow-pill">(01) • WHY GRACE AGENCY</span>
+        <h2 class="display-h2" style="margin-top:0.85rem;">
+          Design Precision Meets <span class="accent-blue">Hands-Free</span> Automation.
+        </h2>
+        <p style="color:var(--text-muted);max-width:60ch;margin-top:0.75rem;font-size:0.95rem;">
+          Most agencies charge thousands before delivering clarity. We give you transparent $100+ entry pricing, direct execution across your preferred stack, and connected systems that work while you sleep.
+        </p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:1.25rem;">
+        <!-- LEFT COMPARISON TOGGLE CARD -->
+        <div class="dark-card card-pad" data-reveal>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1rem;">
+            <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">AGENCY COMPARISON</span>
+            <div class="toggle-pills">
+              <button type="button" class="toggle-pill-btn active" data-comp-tab="grace">GRACE AGENCY</button>
+              <button type="button" class="toggle-pill-btn" data-comp-tab="other">OTHER AGENCIES</button>
+            </div>
           </div>
-          <div class="stopwatch-readout" aria-live="off">
-            <span data-sw-main>00:00:00</span>
-            <span class="stopwatch-ms" data-sw-ms>.00</span>
+          <h3 id="comparison-title" style="font-family:var(--font-display);font-size:1.28rem;margin:0;">Full-Stack Growth Execution</h3>
+          <ul id="comparison-list" class="check-list">
+            <li>Transparent pricing starting at $100 USD per platform</li>
+            <li>Custom websites built for speed, SEO &amp; conversion</li>
+            <li>Hands-free marketing automation &amp; CRM workflows</li>
+            <li>Direct founder-led communication via WhatsApp, Gmail &amp; Upwork</li>
+          </ul>
+        </div>
+
+        <!-- RIGHT LIVE METRICS + STOPWATCH CHRONOMETER CARD -->
+        <div class="dark-card card-pad" data-reveal>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+            <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">PERFORMANCE TELEMETRY</span>
+            <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--blue-bright);">● LIVE</span>
           </div>
-          <div class="stopwatch-controls">
-            <div style="display:flex;gap:0.4rem;">
+          <div class="mini-bento-2x2">
+            <div class="mini-stat-box">
+              <div class="mini-stat-num">99/100</div>
+              <div class="mini-stat-cap">LIGHTHOUSE SPEED SCORE</div>
+            </div>
+            <div class="mini-stat-box">
+              <div class="mini-stat-num">+310%</div>
+              <div class="mini-stat-cap">LEAD PIPELINE LIFT</div>
+            </div>
+            <div class="mini-stat-box">
+              <div class="mini-stat-num">$100+</div>
+              <div class="mini-stat-cap">MODULAR ENTRY PRICE</div>
+            </div>
+            <div class="mini-stat-box">
+              <div class="mini-stat-num">&lt; 24h</div>
+              <div class="mini-stat-cap">WHATSAPP &amp; EMAIL SLA</div>
+            </div>
+          </div>
+
+          <div class="stopwatch-bar" data-stopwatch>
+            <div>
+              <div style="font-family:var(--font-mono);font-size:0.58rem;color:var(--text-muted);">SESSION CHRONOMETER</div>
+              <div class="stopwatch-digits"><span data-sw-main>00:00:00</span><span data-sw-ms style="font-size:0.8rem;color:#ffffff;">.00</span></div>
+            </div>
+            <div style="display:flex;gap:0.35rem;align-items:center;">
               <button type="button" class="sw-btn active" data-sw-toggle>PAUSE</button>
               <button type="button" class="sw-btn" data-sw-lap>LAP</button>
               <button type="button" class="sw-btn" data-sw-reset>RESET</button>
             </div>
-            <span data-sw-lap-list style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">Tracking active session</span>
+            <div data-sw-lap-list style="width:100%;font-family:var(--font-mono);font-size:0.64rem;color:var(--text-muted);">Click LAP to record a timing benchmark</div>
           </div>
         </div>
       </div>
-    </div>
 
-    <div class="video-hud-pill">
-      <span>HERO VIDEO ENGINE • OBSIDIAN &amp; GOLD</span>
-      <button type="button" id="hero-video-toggle">PAUSE VIDEO</button>
-    </div>
-  </section>
-
-  <!-- DUAL PLATFORM MARQUEE -->
-  <div class="marquee-band" id="after-hero">
-    <div class="marquee-track">
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WIX &amp; WIX STUDIO</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WORDPRESS &amp; WOOCOMMERCE</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WEBFLOW</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>SHOPIFY</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>FRAMER &amp; REACT</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>KLAVIYO &amp; MAILCHIMP</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>ACTIVECAMPAIGN &amp; HUBSPOT</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>ZAPIER &amp; MAKE</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>N8N &amp; GOHIGHLEVEL</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>TECHNICAL SEO</strong></span>
-      <!-- Repeat for seamless loop -->
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WIX &amp; WIX STUDIO</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WORDPRESS &amp; WOOCOMMERCE</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>WEBFLOW</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>SHOPIFY</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>FRAMER &amp; REACT</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>KLAVIYO &amp; MAILCHIMP</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>ACTIVECAMPAIGN &amp; HUBSPOT</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>ZAPIER &amp; MAKE</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>N8N &amp; GOHIGHLEVEL</strong></span>
-      <span class="marquee-item"><span class="marquee-diamond"></span><strong>TECHNICAL SEO</strong></span>
-    </div>
-  </div>
-
-  <!-- SECTION 01: DISTINCT CHAMFERED SERVICES OVERVIEW -->
-  <section class="section-pad bg-grid-pattern">
-    <div class="container">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:3rem;" data-reveal>
-        <div>
-          <span class="eyebrow-tag"><span class="eyebrow-dot"></span> (01) • Core Pillars</span>
-          <h2 class="display-title" style="font-size:clamp(2rem,3.8vw,3.3rem);margin-top:1rem;">
-            Four Growth Engines.<br /><span class="gold-gradient-text">Every Project Starts at $100 USD.</span>
-          </h2>
-        </div>
-        <a href="services.html" class="btn-outline">
-          <span>View All Platforms &amp; Specs</span>
-          <span aria-hidden="true">→</span>
-        </a>
-      </div>
-
-      <div class="grid-2">
-        <article class="chamfer-box card-pad" data-reveal>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
-            <span class="index-badge">[ 01 ] Website Design &amp; Dev</span>
-            <span style="font-family:var(--font-mono);color:var(--gold-bright);font-weight:700;">FROM $100</span>
-          </div>
-          <h3 class="display-title" style="font-size:1.65rem;margin-bottom:0.75rem;">High-Speed, Conversion-First Websites</h3>
-          <p style="color:var(--text-muted);margin-bottom:1rem;">
-            Choose 1-page landing sites or full multi-page business &amp; e-commerce builds. Clean responsive layouts, fast load speeds, and direct lead capture.
-          </p>
-          <div class="platform-chip-grid">
-            <span class="platform-chip">Wix / Wix Studio</span>
-            <span class="platform-chip">WordPress</span>
-            <span class="platform-chip">Webflow</span>
-            <span class="platform-chip">Shopify</span>
-            <span class="platform-chip">Framer</span>
-            <span class="platform-chip">Squarespace</span>
-            <span class="platform-chip">Custom Code</span>
-          </div>
-          <div style="margin-top:1.5rem;">
-            <a href="contact.html?service=website" class="hand-cue">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 5l7 7-7 7v-4H4v-6h9V5z" /></svg>
-              <span>Select Pages &amp; Price →</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="chamfer-box card-pad" data-reveal>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
-            <span class="index-badge">[ 02 ] Email Marketing</span>
-            <span style="font-family:var(--font-mono);color:var(--gold-bright);font-weight:700;">FROM $100</span>
-          </div>
-          <h3 class="display-title" style="font-size:1.65rem;margin-bottom:0.75rem;">Automated Flows &amp; Revenue Campaigns</h3>
-          <p style="color:var(--text-muted);margin-bottom:1rem;">
-            Turn subscribers into repeat buyers with welcome sequences, abandoned cart recovery, branded templates, and smart audience segmentation.
-          </p>
-          <div class="platform-chip-grid">
-            <span class="platform-chip">Klaviyo</span>
-            <span class="platform-chip">Mailchimp</span>
-            <span class="platform-chip">ActiveCampaign</span>
-            <span class="platform-chip">HubSpot</span>
-            <span class="platform-chip">Brevo</span>
-            <span class="platform-chip">ConvertKit</span>
-            <span class="platform-chip">Omnisend</span>
-          </div>
-          <div style="margin-top:1.5rem;">
-            <a href="contact.html?service=email" class="hand-cue">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 5l7 7-7 7v-4H4v-6h9V5z" /></svg>
-              <span>Configure Email Scope →</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="chamfer-box card-pad" data-reveal>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
-            <span class="index-badge">[ 03 ] Automation &amp; Integration</span>
-            <span style="font-family:var(--font-mono);color:var(--gold-bright);font-weight:700;">FROM $100</span>
-          </div>
-          <h3 class="display-title" style="font-size:1.65rem;margin-bottom:0.75rem;">Zero-Manual Workflow Pipelines</h3>
-          <p style="color:var(--text-muted);margin-bottom:1rem;">
-            Connect forms, CRMs, payment gateways, calendars, and email tools so leads trigger instant notifications, invoices, and onboarding automatically.
-          </p>
-          <div class="platform-chip-grid">
-            <span class="platform-chip">Zapier</span>
-            <span class="platform-chip">Make (Integromat)</span>
-            <span class="platform-chip">n8n</span>
-            <span class="platform-chip">GoHighLevel</span>
-            <span class="platform-chip">Airtable &amp; Notion</span>
-            <span class="platform-chip">Webhooks &amp; APIs</span>
-          </div>
-          <div style="margin-top:1.5rem;">
-            <a href="contact.html?service=automation" class="hand-cue">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 5l7 7-7 7v-4H4v-6h9V5z" /></svg>
-              <span>Add Integrations →</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="chamfer-box card-pad" data-reveal>
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
-            <span class="index-badge">[ 04 ] SEO &amp; Search Visibility</span>
-            <span style="font-family:var(--font-mono);color:var(--gold-bright);font-weight:700;">FROM $100</span>
-          </div>
-          <h3 class="display-title" style="font-size:1.65rem;margin-bottom:0.75rem;">Rank-Ready Architecture &amp; Audits</h3>
-          <p style="color:var(--text-muted);margin-bottom:1rem;">
-            Bundle SEO directly with your Wix, WordPress, or Shopify build — schema markup, keyword architecture, metadata, speed tuning, and Google indexing.
-          </p>
-          <div class="platform-chip-grid">
-            <span class="platform-chip">Google Search Console</span>
-            <span class="platform-chip">GA4 Tracking</span>
-            <span class="platform-chip">Wix / Shopify SEO</span>
-            <span class="platform-chip">Yoast / RankMath</span>
-            <span class="platform-chip">Technical Schema</span>
-          </div>
-          <div style="margin-top:1.5rem;">
-            <a href="contact.html?service=seo" class="hand-cue">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 5l7 7-7 7v-4H4v-6h9V5z" /></svg>
-              <span>Include SEO ($100+) →</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 02: LIVE METRICS & STOPWATCH PROOF -->
-  <section class="section-pad section-border-top" style="background:var(--bg-obsidian);">
-    <div class="container">
-      <div style="margin-bottom:2.5rem;" data-reveal>
-        <span class="eyebrow-tag"><span class="eyebrow-dot"></span> (02) • Proof &amp; Transparency</span>
-        <h2 class="display-title" style="font-size:clamp(1.9rem,3.4vw,2.9rem);margin-top:1rem;">
-          Built Without Bloat. Priced Without Guesswork.
-        </h2>
-      </div>
-
+      <!-- 4 STEP CARDS -->
       <div class="grid-4">
-        <div class="chamfer-box card-pad" data-reveal>
-          <div class="display-title gold-gradient-text" style="font-size:2.7rem;" data-count-to="100" data-prefix="$">$100</div>
-          <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--gold);margin-top:0.35rem;">MINIMUM ENTRY PRICE</div>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.75rem;">Every individual service — Website, SEO, Email, or Integration — begins at a clear $100 USD floor.</p>
+        <div class="dark-card" style="padding:1.15rem;" data-reveal>
+          <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">STEP 01</span>
+          <h4 style="font-family:var(--font-display);font-size:1rem;margin:0.4rem 0 0.35rem;">Audit &amp; Scope</h4>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">Pick your services, platforms, pages, and $100+ budget inside our live estimator.</p>
         </div>
-
-        <div class="chamfer-box card-pad" data-reveal>
-          <div class="display-title gold-gradient-text" style="font-size:2.7rem;" data-count-to="30" data-suffix="+">30+</div>
-          <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--gold);margin-top:0.35rem;">PLATFORMS COVERED</div>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.75rem;">No forced migrations. We build inside the web, email, and automation stack your business prefers.</p>
+        <div class="dark-card" style="padding:1.15rem;" data-reveal>
+          <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">STEP 02</span>
+          <h4 style="font-family:var(--font-display);font-size:1rem;margin:0.4rem 0 0.35rem;">Design &amp; Flow</h4>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">Responsive layouts, SEO structure, and custom email templates crafted cleanly.</p>
         </div>
-
-        <div class="chamfer-box card-pad" data-reveal>
-          <div class="display-title gold-gradient-text" style="font-size:2.7rem;" data-count-to="300" data-prefix="$">$300</div>
-          <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--gold);margin-top:0.35rem;">EXAMPLE BUNDLE TOTAL</div>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.75rem;">Wix 1-Page Website ($100) + SEO ($100) + Integration ($100) calculated live before you book.</p>
+        <div class="dark-card" style="padding:1.15rem;" data-reveal>
+          <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">STEP 03</span>
+          <h4 style="font-family:var(--font-display);font-size:1rem;margin:0.4rem 0 0.35rem;">Integrate &amp; Test</h4>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">Connect Zapier, Make, n8n, CRMs, calendars, and webhooks end to end.</p>
         </div>
-
-        <div class="chamfer-box card-pad" data-reveal>
-          <div class="display-title gold-gradient-text" style="font-size:2.7rem;" data-count-to="24" data-suffix="h">24h</div>
-          <div style="font-family:var(--font-mono);font-size:0.74rem;color:var(--gold);margin-top:0.35rem;">RAPID RESPONSE SLA</div>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.75rem;">Direct communication via Gmail, WhatsApp, or Upwork — zero middlemen or account handoffs.</p>
+        <div class="dark-card" style="padding:1.15rem;" data-reveal>
+          <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">STEP 04</span>
+          <h4 style="font-family:var(--font-display);font-size:1rem;margin:0.4rem 0 0.35rem;">Launch &amp; Handover</h4>
+          <p style="font-size:0.82rem;color:var(--text-muted);margin:0;">Go live with full ownership, speed verification, and direct support.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 03: IVORY CONTRAST BREAK — HOW OUR SELF-PRICING WORKS -->
-  <section class="section-pad ivory-section">
+  <!-- SECTION 3: EVERY PLATFORM. STARTING AT $100 USD. -->
+  <section class="section-pad section-border-top" style="background:var(--bg-black);">
     <div class="container">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-bottom:2.75rem;" data-reveal>
+      <div style="margin-bottom:1.75rem;" data-reveal>
+        <span class="eyebrow-pill">(02) • PLATFORMS &amp; CAPABILITIES</span>
+        <h2 class="display-h2" style="margin-top:0.85rem;">
+          Every Platform. <span class="accent-blue">Starting at $100 USD.</span>
+        </h2>
+        <p style="color:var(--text-muted);max-width:60ch;margin-top:0.65rem;font-size:0.94rem;">
+          Click any capability or platform below to configure your exact pages, scope, and combined total in our calculator.
+        </p>
+      </div>
+
+      <div class="highlight-banner" data-reveal>
         <div>
-          <span class="eyebrow-tag"><span class="eyebrow-dot"></span> (03) • Self-Service Estimator</span>
-          <h2 class="display-title" style="font-size:clamp(2rem,3.6vw,3rem);margin-top:1rem;color:var(--text-dark);">
-            Pick Your Stack. Pick Your Pages.<br />See Your Exact Total Instantly.
-          </h2>
+          <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);letter-spacing:0.1em;">MODULAR AGENCY PRICING</span>
+          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;margin-top:0.2rem;">$100+ <span style="font-size:0.95rem;font-weight:500;color:var(--text-muted);">/ per service pillar</span></div>
+          <div style="font-size:0.84rem;color:var(--text-muted);">e.g. Wix 1-Page ($100) + SEO ($100) + Integration ($100) = $300 USD total</div>
         </div>
-        <a href="contact.html" class="btn-gold">
-          <span>Open Live Price Calculator</span>
-          <span>↗</span>
-        </a>
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <span class="header-pill-tag">30+ TOOLS</span>
+          <a href="#calculator-section" class="btn-blue btn-sm">CONFIGURE YOUR PRICE ↗</a>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <button type="button" class="sw-btn active" data-service-filter="all">ALL PLATFORMS</button>
+        <button type="button" class="sw-btn" data-service-filter="website">WEBSITE DESIGN</button>
+        <button type="button" class="sw-btn" data-service-filter="email">EMAIL MARKETING</button>
+        <button type="button" class="sw-btn" data-service-filter="seo">SEO &amp; BOOKING</button>
+        <button type="button" class="sw-btn" data-service-filter="automation">AUTOMATION &amp; API</button>
+      </div>
+
+      <!-- STACKED SERVICE CARD 1 -->
+      <article class="service-stack-card" data-service-category="website" data-reveal>
+        <div class="service-card-head">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">01 // WEBSITE DESIGN &amp; DEVELOPMENT</span>
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin:0.3rem 0 0.45rem;">High-Converting Website Design</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;max-width:66ch;margin:0;">Responsive 1-page landing pages to full multi-page business websites &amp; e-commerce storefronts built for speed and conversions.</p>
+          </div>
+          <div class="price-badge-box">
+            <strong>$100</strong>
+            <span>STARTING USD</span>
+          </div>
+        </div>
+        <div class="platform-grid-4">
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Wix / Wix Studio</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>WordPress</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Webflow</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Shopify</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Squarespace</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Framer</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>GoHighLevel Sites</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=website" class="platform-pill-item"><span>Custom React / HTML</span><span class="tag-mini">+$100</span></a>
+        </div>
+        <div class="service-card-foot">
+          <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">INCLUDES: MOBILE UI • SPEED OPTIMIZATION • LEAD CAPTURE • SEO BASE</span>
+          <a href="#calculator-section" class="btn-blue btn-sm">PICK PAGES &amp; PRICE →</a>
+        </div>
+      </article>
+
+      <!-- STACKED SERVICE CARD 2 -->
+      <article class="service-stack-card" data-service-category="email" data-reveal>
+        <div class="service-card-head">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">02 // EMAIL MARKETING &amp; RETENTION</span>
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin:0.3rem 0 0.45rem;">Email Marketing &amp; Lifecycle Flows</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;max-width:66ch;margin:0;">Turn traffic into repeat customers with welcome sequences, cart recovery, branded templates, and DNS deliverability setup.</p>
+          </div>
+          <div class="price-badge-box">
+            <strong>$100</strong>
+            <span>STARTING USD</span>
+          </div>
+        </div>
+        <div class="platform-grid-4">
+          <a href="contact.html?service=email" class="platform-pill-item"><span>Klaviyo</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>Mailchimp</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>ActiveCampaign</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>HubSpot Email</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>Brevo</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>ConvertKit (Kit)</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>Omnisend</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=email" class="platform-pill-item"><span>MailerLite / Flodesk</span><span class="tag-mini">+$100</span></a>
+        </div>
+        <div class="service-card-foot">
+          <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">INCLUDES: WELCOME FLOW • SEGMENTATION • TEMPLATES • SPF/DKIM SETUP</span>
+          <a href="#calculator-section" class="btn-blue btn-sm">ADD EMAIL MARKETING →</a>
+        </div>
+      </article>
+
+      <!-- STACKED SERVICE CARD 3 -->
+      <article class="service-stack-card" data-service-category="seo" data-reveal>
+        <div class="service-card-head">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">03 // SEO &amp; SMART SCHEDULING</span>
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin:0.3rem 0 0.45rem;">SEO Visibility &amp; Booking Systems</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;max-width:66ch;margin:0;">Rank higher on Google with on-page &amp; technical SEO, Search Console indexing, and automated client booking calendars.</p>
+          </div>
+          <div class="price-badge-box">
+            <strong>$100</strong>
+            <span>STARTING USD</span>
+          </div>
+        </div>
+        <div class="platform-grid-4">
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Google Search Console</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>GA4 &amp; Tag Manager</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Wix &amp; Shopify SEO</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Yoast / RankMath</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Calendly / Acuity</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Google Business Profile</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>JSON-LD Schema</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=seo" class="platform-pill-item"><span>Semrush / Ahrefs Audit</span><span class="tag-mini">+$100</span></a>
+        </div>
+        <div class="service-card-foot">
+          <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">INCLUDES: KEYWORD MAPPING • METADATA • SITEMAP • BOOKING SYNC</span>
+          <a href="#calculator-section" class="btn-blue btn-sm">ADD SEO ($100+) →</a>
+        </div>
+      </article>
+
+      <!-- STACKED SERVICE CARD 4 -->
+      <article class="service-stack-card" data-service-category="automation" data-reveal>
+        <div class="service-card-head">
+          <div>
+            <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">04 // WORKFLOW AUTOMATION &amp; INTEGRATION</span>
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin:0.3rem 0 0.45rem;">Workflow Automation &amp; API Integrations</h3>
+            <p style="color:var(--text-muted);font-size:0.9rem;max-width:66ch;margin:0;">Eliminate manual busywork by connecting forms, CRMs, payment processors, Slack/WhatsApp alerts, and spreadsheets.</p>
+          </div>
+          <div class="price-badge-box">
+            <strong>$100</strong>
+            <span>STARTING USD</span>
+          </div>
+        </div>
+        <div class="platform-grid-4">
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>Zapier</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>Make (Integromat)</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>n8n</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>GoHighLevel Workflows</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>HubSpot CRM Sync</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>Airtable &amp; Notion</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>Stripe / PayPal / Paystack</span><span class="tag-mini">+$100</span></a>
+          <a href="contact.html?service=automation" class="platform-pill-item"><span>Webhooks &amp; Custom API</span><span class="tag-mini">+$100</span></a>
+        </div>
+        <div class="service-card-foot">
+          <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--text-muted);">INCLUDES: MULTI-STEP TRIGGERS • CRM SYNC • PAYMENT ALERTS • TESTING</span>
+          <a href="#calculator-section" class="btn-blue btn-sm">ADD AUTOMATION →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 4: WHITE CONTRAST BREAK — TRUSTED BY FOUNDERS & GROWING BRANDS -->
+  <section id="testimonials" class="section-pad light-section">
+    <div class="container">
+      <div style="margin-bottom:2.25rem;" data-reveal>
+        <span class="eyebrow-pill" style="background:rgba(59,130,246,0.12);color:#1d4ed8;border-color:rgba(59,130,246,0.35);">CLIENT TESTIMONIALS</span>
+        <h2 class="display-h2" style="color:var(--text-dark);margin-top:0.85rem;">
+          Trusted by Founders &amp; Growing Brands.
+        </h2>
+        <p style="color:#475569;max-width:58ch;margin-top:0.6rem;font-size:0.95rem;">
+          Real results across website builds, SEO optimization, email lifecycle automation, and Zapier/Make pipelines.
+        </p>
       </div>
 
       <div class="grid-3">
-        <div class="chamfer-box card-pad" data-reveal>
-          <span class="index-badge" style="color:#8a5e0b;">STEP 01</span>
-          <h3 class="display-title" style="font-size:1.35rem;margin-block:0.75rem;color:var(--text-dark);">Select Services You Need</h3>
-          <p style="color:#4b473f;font-size:0.95rem;">
-            Mix and match Website Design, SEO Optimization, Email Marketing, and Automation &amp; Integration. Each selected pillar starts at $100 USD.
+        <article class="light-card" data-reveal>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+            <span style="background:#090d16;color:#fff;font-family:var(--font-mono);font-size:0.62rem;padding:0.25rem 0.55rem;border-radius:4px;">VERIFIED CLIENT</span>
+            <span class="stars-row" aria-label="5 out of 5 stars">★★★★★</span>
+          </div>
+          <p style="color:#334155;font-size:0.92rem;margin:0 0 1.25rem;">
+            “Grace Agency built our Wix website, configured on-page SEO, and connected our lead form straight to WhatsApp and CRM. Fast, transparent pricing and zero fluff.”
           </p>
-        </div>
-        <div class="chamfer-box card-pad" data-reveal>
-          <span class="index-badge" style="color:#8a5e0b;">STEP 02</span>
-          <h3 class="display-title" style="font-size:1.35rem;margin-block:0.75rem;color:var(--text-dark);">Choose Platform, Pages &amp; Budget</h3>
-          <p style="color:#4b473f;font-size:0.95rem;">
-            Pick Wix, WordPress, Webflow, Shopify, Klaviyo, or Zapier — choose 1 to 12+ pages, and adjust your price slider starting from $100 USD.
+          <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.85rem;border-top:1px solid #e2e8f0;">
+            <div>
+              <strong style="display:block;font-size:0.88rem;color:#090d16;">David Okonkwo</strong>
+              <span style="font-size:0.75rem;color:#64748b;">Founder, Apex Advisory</span>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.62rem;background:#eff6ff;color:#1d4ed8;padding:0.25rem 0.5rem;border-radius:4px;">WIX + SEO</span>
+          </div>
+        </article>
+
+        <article class="light-card" data-reveal>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+            <span style="background:#090d16;color:#fff;font-family:var(--font-mono);font-size:0.62rem;padding:0.25rem 0.55rem;border-radius:4px;">VERIFIED CLIENT</span>
+            <span class="stars-row" aria-label="5 out of 5 stars">★★★★★</span>
+          </div>
+          <p style="color:#334155;font-size:0.92rem;margin:0 0 1.25rem;">
+            “Our Klaviyo welcome and cart recovery flows started generating orders within days. Being able to pick our exact scope starting at $100 made budgeting effortless.”
           </p>
-        </div>
-        <div class="chamfer-box card-pad" data-reveal>
-          <span class="index-badge" style="color:#8a5e0b;">STEP 03</span>
-          <h3 class="display-title" style="font-size:1.35rem;margin-block:0.75rem;color:var(--text-dark);">Send Your Itemized Quote</h3>
-          <p style="color:#4b473f;font-size:0.95rem;">
-            Review your live total (e.g. Wix 1-Page + SEO + Integration = $300 USD) and dispatch directly to Grace Agency via Gmail, WhatsApp, or Upwork.
+          <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.85rem;border-top:1px solid #e2e8f0;">
+            <div>
+              <strong style="display:block;font-size:0.88rem;color:#090d16;">Hannah Reyes</strong>
+              <span style="font-size:0.75rem;color:#64748b;">Director, Vela Skincare</span>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.62rem;background:#eff6ff;color:#1d4ed8;padding:0.25rem 0.5rem;border-radius:4px;">KLAVIYO</span>
+          </div>
+        </article>
+
+        <article class="light-card" data-reveal>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+            <span style="background:#090d16;color:#fff;font-family:var(--font-mono);font-size:0.62rem;padding:0.25rem 0.55rem;border-radius:4px;">VERIFIED CLIENT</span>
+            <span class="stars-row" aria-label="5 out of 5 stars">★★★★★</span>
+          </div>
+          <p style="color:#334155;font-size:0.92rem;margin:0 0 1.25rem;">
+            “They connected Webflow, Stripe, Airtable, and Make in 48 hours. Every booking now triggers an invoice and onboarding email automatically.”
           </p>
-        </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.85rem;border-top:1px solid #e2e8f0;">
+            <div>
+              <strong style="display:block;font-size:0.88rem;color:#090d16;">Daniel Brooks</strong>
+              <span style="font-size:0.75rem;color:#64748b;">COO, Northstar Ops</span>
+            </div>
+            <span style="font-family:var(--font-mono);font-size:0.62rem;background:#eff6ff;color:#1d4ed8;padding:0.25rem 0.5rem;border-radius:4px;">MAKE + API</span>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="btn-dark" style="background:#090d16;color:#ffffff;">VIEW UPWORK PROFILE &amp; REVIEWS ↗</a>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="brand-logo" style="margin-bottom:1rem;">
-            <svg class="brand-mark" viewBox="0 0 48 48" fill="none">
-              <polygon points="10,2 46,2 46,38 38,46 2,46 2,10" fill="#0B0B0F" stroke="#E5B84B" stroke-width="2" />
-              <path d="M31 15H18L13 20V28L18 33H31V24H23" stroke="#FFD36E" stroke-width="2.8" stroke-linecap="square" />
-              <rect x="29" y="29" width="5" height="5" fill="#D97736" />
-            </svg>
-            <div class="brand-text">
-              <span class="brand-name">GRACE <span>AGENCY</span></span>
-              <span class="brand-tag">PRECISION DIGITAL SYSTEMS</span>
-            </div>
-          </a>
-          <p style="color:var(--text-muted);max-width:38ch;font-size:0.92rem;">
-            High-impact websites, email retention flows, SEO visibility, and seamless business automations — transparent pricing starting from $100 USD.
-          </p>
-          <div style="margin-top:1.25rem;font-family:var(--font-mono);font-size:0.78rem;display:flex;flex-direction:column;gap:0.45rem;">
-            <div>EMAIL: <a href="mailto:graceagencyb@gmail.com" style="color:var(--gold-bright);">graceagencyb@gmail.com</a></div>
-            <div>WHATSAPP: <a href="https://wa.me/2349133304431" target="_blank" rel="noopener" style="color:var(--gold-bright);">+234 913 330 4431</a></div>
-            <div>UPWORK: <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" style="color:var(--gold-bright);">Verified Freelancer Profile ↗</a></div>
-          </div>
-        </div>
+  <!-- SECTION 5: READY TO BUILD & AUTOMATE? + CALCULATOR SECTION FROM PREVIOUS DESIGN -->
+  <section id="calculator-section" class="section-pad" style="background:var(--bg-black);">
+    <div class="container" id="quote-calculator">
+      <div style="margin-bottom:2rem;" data-reveal>
+        <span class="eyebrow-pill">(03) • START YOUR PROJECT ($100+ CALCULATOR)</span>
+        <h2 class="display-h2" style="margin-top:0.85rem;">
+          Ready to Build &amp; <span class="accent-blue">Automate?</span>
+        </h2>
+        <p style="color:var(--text-muted);max-width:62ch;margin-top:0.65rem;font-size:0.95rem;">
+          Configure your exact services below (each starts at <strong style="color:#ffffff;">$100 USD</strong>), choose your platform, page count, and budget tier, see your live total, and send straight to <strong style="color:#ffffff;">graceagencyb@gmail.com</strong> or WhatsApp <strong style="color:#ffffff;">+2349133304431</strong>.
+        </p>
+      </div>
 
-        <div>
-          <h4 class="field-label" style="margin-bottom:1rem;">Pages</h4>
-          <a href="index.html" class="footer-link"><span>01 / Home</span><span>→</span></a>
-          <a href="about.html" class="footer-link"><span>02 / About Grace Agency</span><span>→</span></a>
-          <a href="services.html" class="footer-link"><span>03 / Services &amp; Platforms</span><span>→</span></a>
-          <a href="contact.html" class="footer-link"><span>04 / Contact &amp; Price Calculator</span><span>→</span></a>
+      <!-- PRESET QUICK BUTTONS & DIRECT CONTACT STRIP -->
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;">
+        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+          <a href="mailto:graceagencyb@gmail.com" class="btn-dark btn-sm">EMAIL: graceagencyb@gmail.com</a>
+          <a href="https://wa.me/2349133304431" target="_blank" rel="noopener" class="btn-dark btn-sm">WHATSAPP: +234 913 330 4431 ↗</a>
+          <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="btn-dark btn-sm">UPWORK PROFILE ↗</a>
         </div>
-
-        <div>
-          <h4 class="field-label" style="margin-bottom:1rem;">Start a Project ($100+)</h4>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.1rem;">
-            Ready to calculate your website, SEO, email marketing, and integration quote?
-          </p>
-          <div style="display:flex;flex-direction:column;gap:0.7rem;">
-            <a href="contact.html" class="btn-gold btn-sm">Launch Price Calculator ↗</a>
-            <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="btn-outline btn-sm">Hire on Upwork ↗</a>
-          </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <button type="button" id="preset-wix-example" class="sw-btn active">Example: Wix 1-Page + SEO + Integration ($300)</button>
+          <button type="button" id="preset-full-suite" class="sw-btn">Preset: Full 4-Service Suite</button>
         </div>
       </div>
 
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.75rem;font-family:var(--font-mono);font-size:0.72rem;color:var(--text-dim);">
+      <!-- FULL INTERACTIVE CALCULATOR (FROM PREVIOUS DESIGN, BLACK & BLUE THEME) -->
+      <div class="calc-layout">
+        <div>
+          <!-- 1. WEBSITE -->
+          <div class="service-toggle-card active" id="card-website">
+            <div class="service-toggle-header">
+              <div>
+                <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">[ 01 ] WEBSITE DESIGN &amp; DEVELOPMENT</span>
+                <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-top:0.2rem;">Website Build (Starts at $100 USD)</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.65rem;">
+                <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--blue-bright);">$100+</span>
+                <div class="check-square" aria-hidden="true">✓</div>
+              </div>
+            </div>
+            <div class="service-config-body">
+              <div style="margin-bottom:1rem;">
+                <label class="field-label" for="web-platform-select">Choose Website Platform</label>
+                <select id="web-platform-select" class="dark-select">
+                  <option value="Wix">Wix / Wix Studio</option>
+                  <option value="WordPress">WordPress / Elementor / WooCommerce</option>
+                  <option value="Webflow">Webflow</option>
+                  <option value="Shopify">Shopify / Shopify Plus</option>
+                  <option value="Framer">Framer</option>
+                  <option value="Squarespace">Squarespace</option>
+                  <option value="Custom Code (React / HTML)">Custom Code (React / Next.js / HTML-CSS-JS)</option>
+                  <option value="GoHighLevel Sites">GoHighLevel Funnel &amp; Website</option>
+                  <option value="Kajabi / ClickFunnels">Kajabi / ClickFunnels</option>
+                </select>
+              </div>
+              <div style="margin-bottom:1rem;">
+                <span class="field-label">Select Number of Pages</span>
+                <div class="option-grid">
+                  <button type="button" class="option-btn selected" data-web-page="1" data-min-price="100">1 Page (Landing)<br /><strong style="color:var(--blue-bright);">$100+</strong></button>
+                  <button type="button" class="option-btn" data-web-page="3" data-min-price="180">3 Pages (Starter)<br /><strong style="color:var(--blue-bright);">$180+</strong></button>
+                  <button type="button" class="option-btn" data-web-page="5" data-min-price="280">5 Pages (Business)<br /><strong style="color:var(--blue-bright);">$280+</strong></button>
+                  <button type="button" class="option-btn" data-web-page="8" data-min-price="420">8 Pages (Growth)<br /><strong style="color:var(--blue-bright);">$420+</strong></button>
+                  <button type="button" class="option-btn" data-web-page="12" data-min-price="600">12+ Pages / Store<br /><strong style="color:var(--blue-bright);">$600+</strong></button>
+                </div>
+              </div>
+              <div>
+                <label class="field-label" for="web-price-number">Choose Your Website Price ($ USD, min $100)</label>
+                <div class="price-range-row">
+                  <input id="web-price-range" type="range" min="100" max="2500" step="10" value="100" class="blue-slider" aria-label="Website budget slider" />
+                  <input id="web-price-number" type="number" min="100" step="10" value="100" class="price-number-input" aria-label="Website price USD" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. SEO -->
+          <div class="service-toggle-card active" id="card-seo">
+            <div class="service-toggle-header">
+              <div>
+                <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">[ 02 ] SEO &amp; SEARCH VISIBILITY</span>
+                <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-top:0.2rem;">On-Page &amp; Technical SEO (Starts at $100 USD)</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.65rem;">
+                <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--blue-bright);">$100+</span>
+                <div class="check-square" aria-hidden="true">✓</div>
+              </div>
+            </div>
+            <div class="service-config-body">
+              <div style="margin-bottom:1rem;">
+                <span class="field-label">Select SEO Scope</span>
+                <div class="option-grid">
+                  <button type="button" class="option-btn selected" data-seo-tier="Starter On-Page & Indexing" data-min-price="100">Starter On-Page &amp; Indexing<br /><strong style="color:var(--blue-bright);">$100+</strong></button>
+                  <button type="button" class="option-btn" data-seo-tier="Technical + Speed + Schema" data-min-price="180">Technical + Speed + Schema<br /><strong style="color:var(--blue-bright);">$180+</strong></button>
+                  <button type="button" class="option-btn" data-seo-tier="Full Growth SEO & Audit" data-min-price="300">Full Growth SEO &amp; Audit<br /><strong style="color:var(--blue-bright);">$300+</strong></button>
+                </div>
+              </div>
+              <div>
+                <label class="field-label" for="seo-price-number">Choose Your SEO Price ($ USD, min $100)</label>
+                <div class="price-range-row">
+                  <input id="seo-price-range" type="range" min="100" max="1500" step="10" value="100" class="blue-slider" aria-label="SEO budget slider" />
+                  <input id="seo-price-number" type="number" min="100" step="10" value="100" class="price-number-input" aria-label="SEO price USD" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. EMAIL MARKETING -->
+          <div class="service-toggle-card" id="card-email">
+            <div class="service-toggle-header">
+              <div>
+                <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">[ 03 ] EMAIL MARKETING</span>
+                <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-top:0.2rem;">Email Flows &amp; Campaigns (Starts at $100 USD)</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.65rem;">
+                <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--blue-bright);">$100+</span>
+                <div class="check-square" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="service-config-body">
+              <div style="margin-bottom:1rem;">
+                <label class="field-label" for="email-platform-select">Choose Email Platform</label>
+                <select id="email-platform-select" class="dark-select">
+                  <option value="Klaviyo">Klaviyo</option>
+                  <option value="Mailchimp">Mailchimp</option>
+                  <option value="ActiveCampaign">ActiveCampaign</option>
+                  <option value="HubSpot">HubSpot Email</option>
+                  <option value="Brevo (Sendinblue)">Brevo (Sendinblue)</option>
+                  <option value="ConvertKit (Kit)">ConvertKit (Kit)</option>
+                  <option value="Omnisend">Omnisend</option>
+                  <option value="GoHighLevel">GoHighLevel Email</option>
+                  <option value="GetResponse / MailerLite">GetResponse / MailerLite</option>
+                </select>
+              </div>
+              <div style="margin-bottom:1rem;">
+                <span class="field-label">Select Email Scope</span>
+                <div class="option-grid">
+                  <button type="button" class="option-btn selected" data-email-tier="Welcome Flow & Setup" data-min-price="100">Welcome Flow &amp; Setup<br /><strong style="color:var(--blue-bright);">$100+</strong></button>
+                  <button type="button" class="option-btn" data-email-tier="Multi-Flow Automation" data-min-price="200">Multi-Flow Automation<br /><strong style="color:var(--blue-bright);">$200+</strong></button>
+                  <button type="button" class="option-btn" data-email-tier="Full Retention System" data-min-price="350">Full Retention System<br /><strong style="color:var(--blue-bright);">$350+</strong></button>
+                </div>
+              </div>
+              <div>
+                <label class="field-label" for="email-price-number">Choose Your Email Price ($ USD, min $100)</label>
+                <div class="price-range-row">
+                  <input id="email-price-range" type="range" min="100" max="1500" step="10" value="100" class="blue-slider" aria-label="Email budget slider" />
+                  <input id="email-price-number" type="number" min="100" step="10" value="100" class="price-number-input" aria-label="Email price USD" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. AUTOMATION & INTEGRATION -->
+          <div class="service-toggle-card active" id="card-automation">
+            <div class="service-toggle-header">
+              <div>
+                <span style="font-family:var(--font-mono);font-size:0.66rem;color:var(--blue-bright);">[ 04 ] AUTOMATION &amp; INTEGRATION</span>
+                <div style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-top:0.2rem;">Workflow &amp; API Integrations (Starts at $100 USD)</div>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.65rem;">
+                <span style="font-family:var(--font-mono);font-size:0.78rem;color:var(--blue-bright);">$100+</span>
+                <div class="check-square" aria-hidden="true">✓</div>
+              </div>
+            </div>
+            <div class="service-config-body">
+              <div style="margin-bottom:1rem;">
+                <label class="field-label" for="auto-platform-select">Choose Automation Platform</label>
+                <select id="auto-platform-select" class="dark-select">
+                  <option value="Zapier">Zapier</option>
+                  <option value="Make (Integromat)">Make (Integromat)</option>
+                  <option value="n8n">n8n</option>
+                  <option value="GoHighLevel Workflows">GoHighLevel Workflows</option>
+                  <option value="HubSpot CRM">HubSpot CRM Integrations</option>
+                  <option value="Custom API / Webhooks">Custom API / Webhooks &amp; Payments</option>
+                  <option value="Airtable / Notion / Slack">Airtable / Notion / Slack Pipeline</option>
+                </select>
+              </div>
+              <div style="margin-bottom:1rem;">
+                <span class="field-label">Select Integration Scope</span>
+                <div class="option-grid">
+                  <button type="button" class="option-btn selected" data-auto-tier="1–2 Core Integrations" data-min-price="100">1–2 Core Integrations<br /><strong style="color:var(--blue-bright);">$100+</strong></button>
+                  <button type="button" class="option-btn" data-auto-tier="3–5 Multi-Step Workflows" data-min-price="200">3–5 Multi-Step Workflows<br /><strong style="color:var(--blue-bright);">$200+</strong></button>
+                  <button type="button" class="option-btn" data-auto-tier="Full Business Pipeline" data-min-price="350">Full Business Pipeline<br /><strong style="color:var(--blue-bright);">$350+</strong></button>
+                </div>
+              </div>
+              <div>
+                <label class="field-label" for="auto-price-number">Choose Your Integration Price ($ USD, min $100)</label>
+                <div class="price-range-row">
+                  <input id="auto-price-range" type="range" min="100" max="2000" step="10" value="100" class="blue-slider" aria-label="Automation budget slider" />
+                  <input id="auto-price-number" type="number" min="100" step="10" value="100" class="price-number-input" aria-label="Automation price USD" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT STICKY RECEIPT & FORM -->
+        <aside class="sticky-receipt">
+          <div class="dark-card card-pad">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.85rem;">
+              <span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--blue-bright);">LIVE ESTIMATE RECEIPT</span>
+              <span id="receipt-service-count" style="font-family:var(--font-mono);font-size:0.66rem;color:var(--text-muted);">3 SERVICES SELECTED</span>
+            </div>
+
+            <div id="receipt-lines"></div>
+
+            <div class="receipt-total-box">
+              <div>
+                <div style="font-family:var(--font-mono);font-size:0.66rem;letter-spacing:0.1em;color:var(--blue-bright);">TOTAL INVESTMENT</div>
+                <div style="font-size:0.75rem;color:var(--text-muted);">All selected services combined</div>
+              </div>
+              <div id="receipt-total" class="receipt-total-amount">$300 USD</div>
+            </div>
+
+            <form id="grace-project-form" style="display:flex;flex-direction:column;gap:0.75rem;">
+              <input type="hidden" id="quote-summary-input" name="quote_summary" />
+              <div>
+                <label class="field-label" for="client-name">Your Name</label>
+                <input id="client-name" type="text" class="dark-input" placeholder="e.g. Sarah Johnson" required />
+              </div>
+              <div>
+                <label class="field-label" for="client-email">Your Email</label>
+                <input id="client-email" type="email" class="dark-input" placeholder="you@company.com" required />
+              </div>
+              <div>
+                <label class="field-label" for="client-company">Business Name / URL (Optional)</label>
+                <input id="client-company" type="text" class="dark-input" placeholder="e.g. Acme Studio" />
+              </div>
+              <div>
+                <label class="field-label" for="client-notes">Project Details</label>
+                <textarea id="client-notes" rows="2" class="dark-textarea" placeholder="Goals, timeline, or preferred platforms..."></textarea>
+              </div>
+
+              <div id="form-status-banner" style="display:none;padding:0.7rem;background:rgba(59,130,246,0.14);border:1px solid var(--blue);border-radius:6px;font-family:var(--font-mono);font-size:0.74rem;color:var(--blue-bright);"></div>
+
+              <button type="button" id="send-whatsapp-btn" class="btn-blue" style="width:100%;">SEND VIA WHATSAPP (+2349133304431) ↗</button>
+              <button type="submit" id="send-email-btn" class="btn-dark" style="width:100%;">SEND TO graceagencyb@gmail.com →</button>
+
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.55rem;">
+                <button type="button" id="copy-quote-btn" class="sw-btn" style="padding:0.55rem;">COPY QUOTE</button>
+                <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="sw-btn" style="padding:0.55rem;text-align:center;">UPWORK ↗</a>
+              </div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-COLUMN FOOTER (MATCHING SCREENSHOT) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-4col">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:0.85rem;">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+              <rect x="2" y="2" width="36" height="36" rx="8" fill="#0B0E15" stroke="#3B82F6" stroke-width="1.8" />
+              <path d="M25.5 13H15.5L12 16.5V23.5L15.5 27H25.5V20.5H19.5" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="26" cy="26" r="2.2" fill="#3B82F6" />
+            </svg>
+            <span class="brand-name">grace<span>agency</span></span>
+          </a>
+          <p style="color:var(--text-muted);font-size:0.84rem;max-width:34ch;margin:0;">
+            High-converting websites, email lifecycle flows, SEO visibility, and workflow automation starting at $100 USD.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Core Services</h4>
+          <a href="services.html" class="footer-link">Website Design ($100+)</a>
+          <a href="services.html" class="footer-link">Email Marketing ($100+)</a>
+          <a href="services.html" class="footer-link">SEO Optimization ($100+)</a>
+          <a href="services.html" class="footer-link">Automation &amp; Integrations</a>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="services.html" class="footer-link">Service</a>
+          <a href="contact.html" class="footer-link">Contact &amp; Calculator</a>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Connect</h4>
+          <a href="mailto:graceagencyb@gmail.com" class="footer-link">graceagencyb@gmail.com</a>
+          <a href="https://wa.me/2349133304431" target="_blank" rel="noopener" class="footer-link">WhatsApp: +234 913 330 4431</a>
+          <a href="https://www.upwork.com/freelancers/~01de6dc9a831761abd?mp_source=share" target="_blank" rel="noopener" class="footer-link">Upwork Profile ↗</a>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.5rem;font-family:var(--font-mono);font-size:0.68rem;color:var(--text-dim);">
         <span>© 2026 GRACE AGENCY. ALL RIGHTS RESERVED.</span>
-        <span>OBSIDIAN &amp; CHAMPAGNE GOLD ARCHITECTURE</span>
+        <span>PRICING STARTS AT $100 USD PER PLATFORM</span>
       </div>
     </div>
   </footer>
 
-  <!-- FLOATING WAYFINDER HAND WIDGET -->
-  <div class="wayfinder-hand-widget" data-next-href="services.html" data-next-label="Explore Services & Platforms" role="button" tabindex="0" aria-label="Navigation guide hand">
+  <!-- FLOATING POINTING HAND GUIDE -->
+  <div class="wayfinder-hand-widget" data-next-href="#calculator-section" data-next-label="BUILD $100+ QUOTE" role="button" tabindex="0">
     <div class="wayfinder-hand-icon" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="currentColor">
         <path d="M21 10.5c0-.83-.67-1.5-1.5-1.5H13l1.1-3.1c.25-.7-.12-1.47-.82-1.72-.5-.18-1.06-.01-1.4.41L8.4 9H4c-1.1 0-2 .9-2 2v7c0 1.1.9 2 2 2h9.5c1.66 0 3.06-1.12 3.46-2.68l1.02-3.95A1.5 1.5 0 0 0 21 10.5z" />
@@ -457,10 +793,11 @@
     </div>
     <div class="wayfinder-meta">
       <span class="wayfinder-kicker">GUIDE HAND</span>
-      <span class="wayfinder-dest">Explore Services &amp; Platforms</span>
+      <span class="wayfinder-dest">START PROJECT ($100+)</span>
     </div>
   </div>
 
   <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
 </body>
 </html>

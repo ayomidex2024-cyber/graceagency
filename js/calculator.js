@@ -201,17 +201,17 @@
     if (receiptLinesEl) {
       if (items.length === 0) {
         receiptLinesEl.innerHTML =
-          '<p style="color:#9b968b;font-size:0.88rem;">Select at least one service on the left to calculate your project total (each service starts at $100 USD).</p>';
+          '<p style="color:#94a3b8;font-size:0.88rem;">Select at least one service on the left to calculate your project total (each service starts at $100 USD).</p>';
       } else {
         receiptLinesEl.innerHTML = items
           .map(
             (item) => `
             <div class="receipt-line">
               <div>
-                <div style="font-weight:600;color:#f7f4ec;">${item.title}</div>
-                <div style="font-family:var(--font-mono);font-size:0.72rem;color:#9b968b;">${item.detail}</div>
+                <div style="font-weight:600;color:#f8fafc;">${item.title}</div>
+                <div style="font-family:var(--font-mono);font-size:0.72rem;color:#94a3b8;">${item.detail}</div>
               </div>
-              <div style="font-family:var(--font-mono);font-weight:700;color:#ffd36e;white-space:nowrap;">$${item.price.toLocaleString()}</div>
+              <div style="font-family:var(--font-mono);font-weight:700;color:#60a5fa;white-space:nowrap;">$${item.price.toLocaleString()}</div>
             </div>`
           )
           .join('');
